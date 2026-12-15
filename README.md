@@ -45,7 +45,7 @@ SQL Server (T-SQL), Power BI
 ## Tài liệu
 
 - [Case study](docs/portfolio_story.pdf): câu chuyện kinh doanh, phát hiện và đề xuất.
-- [Tài liệu phương pháp và kết quả chi tiết](docs/customer_analysis.pdf): định nghĩa, câu lệnh T-SQL và bảng kết quả.
+- [Tài liệu phương pháp và kết quả chi tiết](customer-lifecycle-analytics/docs/customer_analysis.pdf): định nghĩa, câu lệnh T-SQL và bảng kết quả.
 
 ## Giả định và giới hạn
 
