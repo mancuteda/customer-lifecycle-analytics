@@ -9,12 +9,6 @@ Phân tích vòng đời khách hàng trên bộ dữ liệu e-commerce **mô ph
 Doanh thu tăng đến từ khách mới hay từ khách quay lại? Nhóm khách nào tạo ra
 nhiều giá trị nhất và nhóm nào có nguy cơ rời đi?
 
-## Dashboard
-![Customer Overview](docs/images/01_overview.png)
-![RFM](docs/images/02_rfm.png)
-![Retention](docs/images/03_retention.png)
-![Cohort](docs/images/04_cohort.png)
-
 ## Phát hiện chính
 - Doanh thu hợp lệ tăng từ 7,6 tỷ (2023) lên 61,8 tỷ VND (2025); AOV ổn định ~3,03 triệu VND.
 - Champions chiếm 17,5% khách nhưng tạo 36,9% doanh thu.
