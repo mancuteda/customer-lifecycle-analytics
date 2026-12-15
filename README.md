@@ -8,17 +8,6 @@ Phân tích vòng đời khách hàng trên bộ dữ liệu e-commerce **mô ph
 
 Doanh thu tăng mạnh qua ba năm, nhưng tăng trưởng đó đến từ việc có thêm khách hàng và đơn hàng, hay từ việc khách hàng quay lại và chi tiêu nhiều hơn? Khách hàng nào tạo ra giá trị, nhóm nào có nguy cơ rời đi?
 
-## Dashboard
-
-<!-- Sau khi upload ảnh vào docs/images/, xóa dòng "<!--" và "-->" bao quanh phần này để ảnh hiển thị.
-
-![Customer Overview](docs/images/01_overview.png)
-![RFM Analysis](docs/images/02_rfm.png)
-![Customer Retention](docs/images/03_retention.png)
-![Cohort Analysis](docs/images/04_cohort.png)
-
--->
-
 Báo cáo Power BI gồm 4 trang: Customer Overview, RFM Analysis, Customer Retention, Cohort Analysis (file: `powerbi/Customer_segment.pbix`).
 
 ## Phát hiện chính
